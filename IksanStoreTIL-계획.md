@@ -33,7 +33,7 @@
 ### 11/9 (월): 전체 구조와 API 프록시
 - 볼 파일
   - `README.md`의 폴더 구조
-  - `app.js` 전체 (30줄)
+  - 저장소 루트의 `app.js` 전체 (27줄, `public/js/`가 아니라 `package.json`과 같은 위치)
   - `docs/FE/TROUBLESHOOTING.md` 1·2번, `docs/FE/DEVLOG.md` 07-21
 - 핵심 개념
   - Express 미들웨어와 `app.use`
