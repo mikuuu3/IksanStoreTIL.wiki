@@ -91,7 +91,7 @@
 
 ### 11/12 (목): 401 처리, 로그인 이동, 캐시
 - 볼 파일
-  - `api.js`: `navigateToLogin`(58줄), capture 단계 클릭 위임(68~85줄), 401 분기(131~142줄), `fetchListWithCache`(158줄)
+  - `api.js`: `navigateToLogin`(58줄), capture 단계 클릭 위임(68-85줄), 401 분기(131-142줄), `fetchListWithCache`(158줄)
   - `public/js/cache.js`, `public/js/skeleton.js`
   - 관련 커밋: `5d6c3d1` (비밀번호 오류 시 강제 로그아웃되던 문제)
 - 핵심 개념
