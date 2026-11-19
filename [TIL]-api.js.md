@@ -8,7 +8,7 @@
   3. `credentials: 'include'`로 세션 쿠키를 함께 보내야 BE가 로그인한 사용자를 알아볼 수 있다.
 
 ### 학습 대상
-- 파일: `public/js/api.js` (`ApiError` 1~10줄, `requestJson` 87~155줄)
+- 파일: `public/js/api.js` (`ApiError` 1-10줄, `requestJson` 87-155줄)
 - 연관 파일
   - `public/*.html`: `api.js`를 `defer` 없이 가장 먼저 불러온다. (예: `order.html` 174줄) 다른 스크립트가 `requestJson`을 써야 하기 때문이다.
   - `public/js/login.js`, `order.js`, `admin-sanctions.js` 등: `requestJson`을 호출하고 `error.code`로 분기하는 화면들
